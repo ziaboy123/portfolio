@@ -78,10 +78,6 @@ export default function Contact() {
             </Reveal>
           ))}
         </div>
-
-        <Reveal className="contact-sign" amount={0.6}>
-          One builder. <span className="text-gradient-brand">Multiple systems.</span>
-        </Reveal>
       </div>
     </section>
   );
