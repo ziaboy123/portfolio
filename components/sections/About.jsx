@@ -2,7 +2,11 @@
 
 import { useRef, useState } from 'react';
 import { motion, AnimatePresence, useReducedMotion, useScroll, useTransform } from 'framer-motion';
-import { Reveal, EASE } from '@/components/ui/motion';
+import Link from 'next/link';
+import { Reveal, EASE, Chevron } from '@/components/ui/motion';
+import { languages } from '@/lib/tech';
+
+const LANGUAGES = languages();
 
 const STATEMENT = 'Build something real. Break it. Fix it. Repeat until it makes sense.';
 
@@ -140,6 +144,24 @@ export default function About() {
             ))}
           </Reveal>
         </div>
+
+        <Reveal className="cap-langs" y={24}>
+          <span className="cap-label">Languages I write</span>
+          <div className="cap-lang-list">
+            {LANGUAGES.map(({ name, count }) => (
+              <span key={name} className="cap-lang">
+                {name}
+                <small>{count} project{count > 1 ? 's' : ''}</small>
+              </span>
+            ))}
+          </div>
+        </Reveal>
+
+        <Reveal y={16}>
+          <Link href="/timeline" className="link-arrow" style={{ marginTop: 40, display: 'inline-flex' }}>
+            The full timeline, month by month <Chevron />
+          </Link>
+        </Reveal>
       </div>
     </section>
   );
