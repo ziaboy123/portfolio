@@ -18,7 +18,7 @@ export const metadata = {
   creator: 'Daniyal Zia',
   openGraph: {
     title: 'Daniyal Zia — Junior IT Professional & Computer Science Student',
-    description: 'One builder. Multiple systems.',
+    description: 'Junior IT Professional · Computer Science Student',
     url: 'https://daniyalzia.co.uk',
     siteName: 'Daniyal Zia',
     locale: 'en_GB',

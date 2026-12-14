@@ -22,7 +22,7 @@ export default function OpengraphImage() {
       >
         <div style={{ fontSize: 132, fontWeight: 700, letterSpacing: '-0.05em', lineHeight: 1 }}>Daniyal Zia.</div>
         <div style={{ marginTop: 28, fontSize: 40, color: '#a1a1a6', display: 'flex' }}>
-          One builder.&nbsp;<span style={{ color: '#ff6b5b' }}>Multiple systems.</span>
+          Junior IT Professional ·&nbsp;<span style={{ color: '#ff6b5b' }}>Computer Science Student</span>
         </div>
         <div style={{ position: 'absolute', bottom: 48, fontSize: 24, color: '#6e6e73' }}>daniyalzia.co.uk</div>
       </div>
