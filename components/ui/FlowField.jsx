@@ -20,8 +20,9 @@ export default function FlowField() {
       Math.cos(y * 0.0024 - t * 0.00009) * 0.8 +
       Math.sin((x - y) * 0.0011 + t * 0.00005) * 0.5;
 
-    function spawn(p, anywhere) {
-      p.x = anywhere ? Math.random() * W : -10 - Math.random() * 40;
+    // New lines start anywhere on screen, so the whole hero stays evenly covered.
+    function spawn(p) {
+      p.x = Math.random() * W;
       p.y = Math.random() * H;
       p.life = 200 + Math.random() * 400;
     }
@@ -37,7 +38,7 @@ export default function FlowField() {
       calm.addColorStop(0, 'rgba(0, 0, 0, 0.14)');
       calm.addColorStop(1, 'rgba(0, 0, 0, 0)');
       const want = Math.round(Math.min(2600, (W * H) / 520));
-      while (parts.length < want) { const p = { red: Math.random() < 0.06 }; spawn(p, true); parts.push(p); }
+      while (parts.length < want) { const p = { red: Math.random() < 0.06 }; spawn(p); parts.push(p); }
       parts.length = want;
     }
 
@@ -53,7 +54,7 @@ export default function FlowField() {
         if (m2 < 14000) { const f = 60 / (m2 + 200); vx += mx * f; vy += my * f; }
         const px = p.x, py = p.y;
         p.x += vx; p.y += vy;
-        if (--p.life < 0 || p.x > W + 10 || p.y < -10 || p.y > H + 10) { spawn(p, false); continue; }
+        if (--p.life < 0 || p.x > W + 10 || p.y < -10 || p.y > H + 10) { spawn(p); continue; }
         const path = p.red ? red : grey;
         path.moveTo(px, py); path.lineTo(p.x, p.y);
       }
