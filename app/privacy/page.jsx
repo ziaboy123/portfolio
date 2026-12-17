@@ -15,7 +15,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage
       title="Privacy."
-      updated="21 October 2026"
+      updated="17 December 2026"
       intro="What this website and the projects on it collect, why, and what you can do about it. The short version: no tracking cookies, and nothing is ever sold or used for advertising."
     >
       <h2>Who is responsible</h2>
@@ -42,7 +42,15 @@ export default function PrivacyPage() {
         14 days. Visits to Cipher and Genie aren&apos;t logged at all.
       </p>
       <p>
-        <strong>Cookies.</strong>{' '}This website sets no cookies.
+        <strong>Cookies.</strong>{' '}This website sets no cookies, except on client previews.
+      </p>
+      <p>
+        <strong>Client previews.</strong>{' '}If I&apos;m building a website for you, I may give you a password to see it
+        before it goes live, at an address under daniyalzia.co.uk/clientpreview. Signing in sets one essential cookie
+        that keeps you signed in to that preview on that device for 7 days. It holds only which preview you opened and
+        when your sign-in ends, and is deleted when you sign out. To stop passwords being guessed, wrong attempts are
+        counted against your IP address for 15 minutes; that count is kept only in the server&apos;s memory and is
+        never written down. Passwords are stored only as secure scrypt hashes.
       </p>
 
       <h2>Delivery and security</h2>
