@@ -4,21 +4,22 @@ Personal portfolio and project hub.
 
 ## Overview
 
-A single-page site serving as the central landing point for my projects, infrastructure, and contact info. Built with Next.js and Tailwind CSS.
+The site at [daniyalzia.co.uk](https://daniyalzia.co.uk): every project, a page for each one, and a timeline of how they came together. Built with Next.js and Tailwind CSS.
 
 ## Stack
 
 - **Next.js 16** — App Router
 - **Tailwind CSS v4**
 - **Framer Motion** — scroll-driven animations
+- **Canvas** — the flowing-line hero background
 
-## Sections
+## Pages
 
-- **Hero** — intro and key metrics
-- **Projects** — featured work with live links
-- **Infrastructure** — homelab overview and service status
-- **About** — background, disciplines, timeline
-- **Contact** — links and reach
+- **Home** (`/`) — hero, projects, about and contact
+- **Projects** (`/projects/<name>`) — a page per project, all from `lib/projects.js`
+- **Timeline** (`/timeline`) — every launch in order, from `lib/timeline.js`
+- **Privacy** and **Terms** (`/privacy`, `/terms`)
+- **Client previews** (`clientpreview/`) — a small separate service that puts a password on unfinished client sites
 
 ## Running locally
 

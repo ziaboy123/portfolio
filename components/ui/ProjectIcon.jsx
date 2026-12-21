@@ -83,6 +83,12 @@ const PATHS = {
       <path d="M12 17v3M8 20h8" />
     </>
   ),
+  board: (
+    <>
+      <path d="M3 8V4h4M21 16v4h-4" />
+      <path d="M12 8v8" />
+    </>
+  ),
   radar: (
     <>
       <circle cx="12" cy="12" r="9" />
