@@ -116,6 +116,13 @@ const PATHS = {
       <path d="M3.5 7 12 11.5 20.5 7M12 11.5v10" />
     </>
   ),
+  clipboard: (
+    <>
+      <path d="M9 4.5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-12a2 2 0 0 0-2-2h-2" />
+      <rect x="9" y="2.5" width="6" height="4" rx="1" />
+      <path d="M8.5 11.5h7M8.5 15.5h4.5" />
+    </>
+  ),
   signal: (
     <>
       <path d="M12 13v8" />
